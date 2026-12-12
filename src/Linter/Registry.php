@@ -237,7 +237,6 @@ final class Registry
             'alias' => ['prebid-ads' /* AG */],
             'scriptlet' => true,
         ],
-
         'scorecardresearch_beacon.js' => ['alias' => ['scorecardresearch.com/beacon.js']],
         'sensors-analytics.js' => ['scriptlet' => true],
 
