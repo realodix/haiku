@@ -5,8 +5,8 @@ namespace Realodix\Haiku\Support;
 final class Tld
 {
     /**
-     * Version 2026110100, Last Updated Sun Nov  1 07:07:02 2026 UTC
-     * https://github.com/arubacao/tld-checker/blob/master/src/RootZoneDatabase.php (054ad40)
+     * Version 2026112200
+     * https://github.com/arubacao/tld-checker/blob/master/src/RootZoneDatabase.php (44b987a)
      */
     const VALUES = [
         'aaa' => true,
@@ -1269,7 +1269,6 @@ final class Tld
         'wtf' => true,
         'xbox' => true,
         'xerox' => true,
-        'xihuan' => true,
         'xin' => true,
         'xn--11b4c3d' => true,
         'xn--1ck2e1b' => true,
