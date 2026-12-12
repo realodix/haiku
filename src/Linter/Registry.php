@@ -155,6 +155,7 @@ final class Registry
         'fingerprint2.js' => ['alias' => ['fingerprintjs2'], 'scriptlet' => true],
         'fingerprint3.js' => ['alias' => ['fingerprintjs3'], 'scriptlet' => true],
         'freestar_pubfig.js' => ['scriptlet' => true],
+        'fundingchoices-reject.js',
         'google-analytics_analytics.js' => [
             'alias' => [
                 'google-analytics.com/analytics.js',
@@ -239,6 +240,7 @@ final class Registry
         ],
         'scorecardresearch_beacon.js' => ['alias' => ['scorecardresearch.com/beacon.js']],
         'sensors-analytics.js' => ['scriptlet' => true],
+        'transcend-reject.js',
 
         // Deprecated, but found in uBlock-1.70.1b4
         'chartbeat.js' => ['alias' => ['static.chartbeat.com/chartbeat.js']],
