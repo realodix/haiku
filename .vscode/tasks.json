@@ -16,18 +16,6 @@
             "problemMatcher": []
         },
         {
-            "label": "[Tests] PHPBench",
-            "type": "shell",
-            "command": "./vendor/bin/phpbench run --file=tests/bench/storage/baseline.xml --report=aggregate",
-            "problemMatcher": []
-        },
-        {
-            "label": "[Tests] PHPBench: Create baseline",
-            "type": "shell",
-            "command": "./vendor/bin/phpbench run --dump-file=tests/bench/storage/baseline.xml",
-            "problemMatcher": []
-        },
-        {
             "label": "[CS] PHP CS Fixer",
             "type": "shell",
             "command": "./vendor/bin/php-cs-fixer fix -v",

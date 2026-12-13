@@ -25,7 +25,6 @@
     },
     "require-dev": {
         "jasonmccreary/double": "^1.1",
-        "phpbench/phpbench": "^1.7",
         "phpstan/phpstan": "^2.3",
         "phpunit/phpunit": "^13.4",
         "realodix/relax": "^1.22"
@@ -65,7 +64,6 @@
         ],
         "cs": "./vendor/bin/php-cs-fixer fix -v",
         "sa": "./vendor/bin/phpstan analyse",
-        "test": "./vendor/bin/phpunit",
-        "bench": "./vendor/bin/phpbench run --report=default"
+        "test": "./vendor/bin/phpunit"
     }
 }
