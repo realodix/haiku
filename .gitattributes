@@ -4,6 +4,7 @@
 /.github export-ignore
 /.vscode export-ignore
 /bin export-ignore
+/dev-tools export-ignore
 /docs export-ignore
 /tests export-ignore
 .dockerignore export-ignore

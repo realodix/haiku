@@ -268,7 +268,7 @@ final class DomainCheck implements Rule
         }
 
         if (ctype_alpha($domain) || (str_starts_with($domain, 'xn--') && !str_contains($domain, '.'))) {
-            if (!isset(Tld::VALUES[$domain])) {
+            if (!isset(Tld::all()[$domain])) {
                 $msg = strlen($domain) <= 4
                     ? "Bad domain: \"{$domain}\" is an invalid TLD."
                     : "Bad domain: \"{$domain}\"";
@@ -285,8 +285,8 @@ final class DomainCheck implements Rule
             $domainInfo = pathinfo($domain);
             $tld = $domainInfo['extension'];
 
-            if (!isset(Tld::VALUES[$tld]) && $tld !== '*') {
-                $hint = Util::getSuggestion(array_keys(Tld::VALUES), $tld);
+            if (!isset(Tld::all()[$tld]) && $tld !== '*') {
+                $hint = Util::getSuggestion(array_keys(Tld::all()), $tld);
                 $err->message("Bad domain: \"{$domain}\" has an invalid TLD.")
                     ->identifier('domain.invalid')
                     ->when($hint, function () use ($err, $hint, $domainInfo) {

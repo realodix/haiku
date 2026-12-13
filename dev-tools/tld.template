@@ -1,0 +1,21 @@
+<?php
+
+namespace Realodix\Haiku\Support;
+
+/**
+ * Top-Level Domain Registry - https://data.iana.org/TLD/tlds-alpha-by-domain.txt
+ * %VERSION_LINE%
+ *
+ * This is an automatically GENERATED file, which should not be manually edited.
+ * Instead edit one of the following:
+ * - dev-tools/build_tld.php
+ * - dev-tools/tld.template
+ */
+final class Tld_Generated
+{
+    const HASH = '%HASH%';
+
+    const DATA = [
+        %TLDS%
+    ];
+}
