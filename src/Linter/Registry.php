@@ -119,6 +119,7 @@ final class Registry
         'webrtc-if',
         'window.name-defuser',
         'xml-prune',
+        'zee-media-video',
         'break-on-call',
     ];
 
